@@ -1,3 +1,3 @@
 nmap 7.99 Advanced Network Mapper for ANDRAX
 sqlmap 1.8 Automatic SQL injection tool for ANDRAX
-hydra 9.5 Network logon crackernmap for ANDRAX
+thc-hydra 9.5 Network logon crackernmap for ANDRAX
